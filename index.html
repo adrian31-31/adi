@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MakeFoodNow</title>
+<link rel="icon" href="IMG_5465.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- COOKIE BANNER -->
+<div id="cookie-banner">
+  <p>Ta strona używa cookies i reklam Google AdSense. 
+     <button id="accept-btn">Akceptuję</button> 
+     <button id="decline-btn">Nie akceptuję</button>
+  </p>
+</div>
+
+<header>
+  <div class="header-left">
+    <div id="logo-placeholder" class="logo-placeholder" aria-hidden="true"></div>
+    <h1>MakeFoodNow</h1>
+  </div>
+  <div class="language-switch">
+    <button onclick="changeLanguage('pl')">PL</button>
+    <button onclick="changeLanguage('en')">EN</button>
+    <button onclick="changeLanguage('de')">DE</button>
+    <button onclick="changeLanguage('fr')">FR</button>
+    <button onclick="changeLanguage('es')">ES</button>
+    <button onclick="changeLanguage('it')">IT</button>
+    <button onclick="changeLanguage('nl')">NL</button>
+    <button onclick="changeLanguage('pt')">PT</button>
+    <button onclick="changeLanguage('ru')">RU</button>
+    <button onclick="changeLanguage('sv')">SV</button>
+  </div>
+</header>
+
+<section class="hero">
+  <h2 id="hero-text">Najlepsze przepisy w jednym miejscu!</h2>
+  <p id="hero-description">Odkryj nasze przepisy podzielone na kategorie: Fast Food, Zdrowsze, Szybkie i Łatwe. Każdy przepis zawiera pełne instrukcje krok po kroku.</p>
+  <p id="hero-insta">Śledź nas na Instagramie: <a href="https://www.instagram.com/makefoodnow?igsh=MTZ2d25jaXRlcDR5ZA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">MakeFoodNow</a></p>
+</section>
+
+<section class="search">
+  <input type="text" id="search" placeholder="Szukaj przepisu..." data-placeholder-pl="Szukaj przepisu..." data-placeholder-en="Search recipes..." data-placeholder-de="Rezepte durchsuchen..." data-placeholder-fr="Rechercher des recettes..." data-placeholder-es="Buscar recetas..." data-placeholder-it="Cerca ricette..." data-placeholder-nl="Recepten zoeken..." data-placeholder-pt="Pesquisar receitas..." data-placeholder-ru="Искать рецепты..." data-placeholder-sv="Sök recept...">
+</section>
+
+<section class="categories">
+  <button class="cat-btn" data-cat="fastfood">Fast Food</button>
+  <button class="cat-btn" data-cat="healthy">Zdrowsze</button>
+  <button class="cat-btn" data-cat="quick">Szybkie</button>
+  <button class="cat-btn" data-cat="latwo">Łatwe</button>
+</section>
+
+<!-- REKLAMA -->
+<div class="ad-box">
+  Tu wklej kod reklamy AdSense
+</div>
+
+<section class="recipes" id="recipes-container">
+</section>
+
+<!-- MODAL -->
+<div id="recipe-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <p id="modal-nameLabel" class="modal-nameLabel"></p>
+    <h3 id="modal-title"></h3>
+    <img id="modal-img" src="" alt="" />
+    <p id="modal-time"></p>
+    <p id="modal-desc"></p>
+    <pre id="modal-full"></pre>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 MakeFoodNow</p>
+  <p><a href="privacy.html">Polityka Prywatności</a></p>
+</footer>
+
+</body>
+</html>
